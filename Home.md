@@ -1,1 +1,1 @@
-Welcome to the flappyvird-vim wiki!
+i dont know how to delete this
